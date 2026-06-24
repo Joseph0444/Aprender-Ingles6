@@ -1,0 +1,288 @@
+/* FUENTE */
+
+body{
+
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#0d1117;
+    color:white;
+
+}
+
+/* MENÚ */
+
+nav{
+
+    background:#161b22;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 40px;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+}
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin:0 10px;
+
+    transition:0.3s;
+
+}
+
+nav a:hover{
+
+    color:#10a37f;
+
+}
+
+/* PORTADA */
+
+.hero{
+
+    text-align:center;
+
+    padding:100px 20px;
+
+    background:linear-gradient(
+        270deg,
+        #0d1117,
+        #10a37f,
+        #0d1117
+    );
+
+    background-size:400% 400%;
+
+    animation:fondo 10s infinite;
+
+}
+
+.hero h1{
+
+    font-size:60px;
+
+    margin-bottom:10px;
+
+}
+
+.hero h2{
+
+    font-size:28px;
+
+}
+
+.hero p{
+
+    max-width:800px;
+
+    margin:auto;
+
+    font-size:18px;
+
+}
+
+/* BOTONES */
+
+button{
+
+    padding:15px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#10a37f;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    margin:10px;
+
+    transition:0.4s;
+
+}
+
+button:hover{
+
+    transform:scale(1.1);
+
+    box-shadow:0 0 20px #10a37f;
+
+}
+
+/* SECCIONES */
+
+section{
+
+    padding:60px 40px;
+
+}
+
+/* CONTENEDOR PRINCIPAL (Agrega esta clase a tu <section>) */
+section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px; /* Controla la separación sin mover las fotos */
+}
+
+/* GALERÍA */
+section img {
+    width: 300px;
+    height: 300px; /* Fuerza a que todas midan lo mismo de alto */
+    object-fit: cover; /* Evita que las imágenes se distorsionen o estiren */
+    border-radius: 15px;
+    transition: transform 0.5s, box-shadow 0.5s; /* Suaviza solo lo necesario */
+    display: block;
+}
+
+section img:hover {
+    transform: scale(1.08); /* Crece sobre su propio eje sin empujar nada */
+    box-shadow: 0 0 25px #10a37f;
+}
+
+/* TARJETAS */
+
+.testimonio{
+
+    background:rgba(255,255,255,0.05);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:20px;
+
+    padding:20px;
+
+    margin:20px;
+
+    transition:0.4s;
+
+}
+
+.testimonio:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 25px rgba(16,163,127,.5);
+
+}
+
+/* TABLA */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+th{
+
+    background:#10a37f;
+
+    padding:15px;
+
+}
+
+td{
+
+    border:1px solid #333;
+
+    padding:15px;
+
+    text-align:center;
+
+}
+
+/* VIDEO */
+
+/* 1. Este contenedor alinea los videos en fila (uno al lado del otro) */
+.contenedor-videos {
+    display: flex;
+    justify-content: center; /* Centra el par de videos en la pantalla */
+    gap: 20px;              /* Deja una separación de 20px entre ambos */
+    padding: 10px;
+}
+
+/* 2. Tus videos con el tamaño correcto y tus esquinas redondeadas */
+iframe {
+    width: 500px;           /* Ancho ideal para que quepan dos juntos */
+    height: 280px;          /* Alto proporcional */
+    border: none;
+    border-radius: 20px;    /* Mantiene tu diseño de esquinas redondeadas */
+}
+
+/* FOOTER */
+
+footer{
+
+    background:#161b22;
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+/* ANIMACIÓN DE FONDO */
+
+@keyframes fondo{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
+
+/* ANIMACIÓN DE APARICIÓN */
+
+.hero,
+section,
+footer{
+
+    animation:aparecer 1.5s;
+
+}
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
